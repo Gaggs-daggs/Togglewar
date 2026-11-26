@@ -1,0 +1,28 @@
+{
+  "name": "shippulse-experiment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ShipPulse onboarding A/B experiment powered by Flagsmith Experimentation",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "simulate": "node scripts/simulate-traffic.mjs"
+  },
+  "dependencies": {
+    "@flagsmith/flagsmith": "^12.4.0",
+    "@flagsmith/nodejs": "^9.1.0",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.7"
+  }
+}
+
